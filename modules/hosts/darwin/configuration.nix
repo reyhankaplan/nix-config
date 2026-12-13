@@ -1,6 +1,6 @@
 { config, inputs, ... }:
 let
-  primaryUser = config.users.kutsan;
+  primaryUser = config.users.reyhan;
 in
 {
   flake.darwinConfigurations = inputs.self.lib.mkDarwin {
